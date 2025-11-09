@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign In - Ebook Library</title>
+  <link rel="stylesheet" href="sign.css">
+<script src="https://kit.fontawesome.com/81bdaedeff.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+<nav id="main">
+  <div id="name">
+    <i class="fa-solid fa-book-open fa-2xl"></i>
+    <span class="logo-text">Ebook Library</span>
+  </div>
+
+  <div id="content">
+<a href="index.html" class="con"><i class="fa-solid fa-house"></i><span class="nav-text">Home</span></a>
+    <a href="sign.html" class="con"><i class="fa-solid fa-right-to-bracket"></i><span class="nav-text">Sign In</span></a>
+<a href="" class="con"><i class="fa-solid fa-book"></i><span class="nav-text">Free Books</span></a>
+    <a href="about.html" class="con"><i class="fa-solid fa-info-circle"></i><span class="nav-text">About</span></a>
+  <a href="help.html" class="con"><i class="fa-solid fa-question-circle"></i><span class="nav-text">Help</span></a>
+  </div>
+
+<div id="imgdiv">
+  <img id="img"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2LODnpJY0yeutdgcQQdEbyTQ15aG3rYbWKw&s"
+                alt="User Profile">
+</div>
+</nav>
+
+  <div id="container">
+<div id="signbox">
+  <div id="sign-header">
+    <i class="fa-solid fa-book-open"></i>
+    <h1>Sign In</h1>
+<p>Welcome back to your library</p>
+  </div>
+
+<form id="sign-form">
+  <div class="form-group">
+<label for="email">
+  <i class="fa-solid fa-envelope"></i>
+  Email
+</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+  </div>
+
+  <div class="form-group">
+    <label for="password">
+<i class="fa-solid fa-lock"></i>
+      Password
+    </label>
+<input type="password" id="password" name="password" placeholder="Enter your password" required>
+  </div>
+
+<div class="form-options">
+  <label class="remember">
+<input type="checkbox" name="remember">
+    <span>Remember me</span>
+  </label>
+  <a href="#" class="forgot-link">Forgot password?</a>
+</div>
+
+  <button type="submit" class="submit-btn">
+    <i class="fa-solid fa-right-to-bracket"></i>
+    Sign In
+  </button>
+
+  <div class="signup-link">
+<p>Don't have an account? <a href="#">Sign up</a></p>
+  </div>
+</form>
+</div>
+  </div>
+
+</body>
+</html>
